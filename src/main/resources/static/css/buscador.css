@@ -1,0 +1,52 @@
+#formBuscador {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+#formBuscador label {
+    font-weight: bold;
+    color: #333;
+}
+
+#inputBusqueda {
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+mark {
+    background-color: #ffab40;
+    color: #000;
+    font-weight: bold;
+    padding: 0 2px;
+    border-radius: 2px;
+}
+
+.notaTarjeta {
+    margin-left: auto;
+    text-align: center;
+}
+
+.notaTarjeta p {
+    margin: 5px 0;
+    color: #000;
+}
+
+.botonEvaluar {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.botonEvaluar:hover {
+    background-color: #0056b3;
+}
+
+@media (max-width: 480px) {
+    .notaTarjeta {
+        margin-left: 0;
+    }
+}

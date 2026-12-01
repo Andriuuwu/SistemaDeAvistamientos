@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador - Avistamiento de Aves</title>
+    <link rel="stylesheet" th:href="@{/css/portada.css}">
+    <link rel="stylesheet" th:href="@{/css/listado.css}">
+    <link rel="stylesheet" th:href="@{/css/buscador.css}">
+    <link rel="stylesheet" th:href="@{/css/modal.css}">
+</head>
+<body>
+    <div th:replace="~{fragments/nav :: navbar}"></div>
+
+    <main>
+        <section class="contListado">
+            <h2 id="tituloListado">Buscador de Avistamientos</h2>
+
+            <form id="formBuscador">
+                <label for="inputBusqueda">Buscar por ave, voluntario o comuna:</label>
+                <input type="text" id="inputBusqueda" name="texto" autocomplete="off">
+            </form>
+
+            <p id="mensajeBusqueda" class="sinAvistamientos" hidden></p>
+            <div id="contTarjetasListado"></div>
+        </section>
+    </main>
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" id="cerrarModal" aria-label="Cerrar">&times;</button>
+                <h2>Evaluar avistamiento</h2>
+            </div>
+            <div class="modal-body">
+                <p id="resumenEvaluacion"></p>
+                <label for="selectNota">Selecciona una nota entre 1 y 7:</label>
+                <select id="selectNota" name="nota">
+                    <option value="">Selecciona una nota</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                </select>
+                    <p id="mensajeNota" hidden></p>
+                <button type="button" class="botonPagina" id="botonGuardarNota">Guardar nota</button>
+            </div>
+        </div>
+    </div>
+    <script th:src="@{/js/modal.js}"></script>
+    <script th:src="@{/js/buscador.js}"></script>
+</body>
+</html>
