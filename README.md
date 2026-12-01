@@ -59,4 +59,4 @@ Proyecto desarrollado en el curso Desarrollo de Aplicaciones Web, Universidad de
 
 ## Autor
 
-Andres Donoso — [GitHub](https://github.com/Andriuuwu) · [LinkedIn](https://www.linkedin.com/in/andres-donoso-847304453/)
+Andres Donoso — [GitHub](https://github.com/Andriuuwu) · [LinkedIn](https://www.linkedin.com/in/andres-donoso-guerra/)
